@@ -1,0 +1,1582 @@
+INFO: kbplacer_plugin_action.py:70: Plugin version: 0.14
+INFO: kbplacer_plugin_action.py:71: Python version: '3.13.7 (main, Aug 15 2025, 12:34:02) [GCC 15.2.1 20250813]'
+INFO: kbplacer_plugin_action.py:72: KiCad version: 9.0.4 with 4.2.3 gtk3 (phoenix) wxWidgets 3.2.8
+INFO: kbplacer_dialog.py:631: Language: en
+INFO: kbplacer_plugin_action.py:80: GUI state: {"layout_path": "/home/micah/Documents/Hack Club/retro-75-kb/layout-simple.json", "key_distance": [19.05, 19.05], "key_info": {"annotation_format": "SW{}", "position_option": "Default", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": ""}, "enable_diode_placement": true, "route_switches_with_diodes": true, "optimize_diodes_orientation": false, "diode_info": {"annotation_format": "D{}", "position_option": "Custom", "position": {"x": 5.08, "y": 4.03, "orientation": 90.0, "side": "Back"}, "template_path": ""}, "additional_elements": [{"annotation_format": "ST{}", "position_option": "Custom", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": ""}], "route_rows_and_columns": false, "template_path": "", "generate_outline": false, "outline_delta": 0.0}
+DEBUG: key_placer.py:424: Set key 1U distance: 19050000/19050000
+DEBUG: key_placer.py:141: Switches by nets: defaultdict(<class 'list'>, {frozenset({'Col_9', 'Row_4'}): ['SW69'], frozenset({'Col_10', 'Row_0'}): ['SW11'], frozenset({'Col_11', 'Row_0'}): ['SW12'], frozenset({'Row_3', 'Col_10'}): ['SW56'], frozenset({'Col_7', 'Row_2'}): ['SW38'], frozenset({'Col_3', 'Row_5'}): ['SW76'], frozenset({'Row_1', 'Col_2'}): ['SW18'], frozenset({'Col_8', 'Row_3'}): ['SW54'], frozenset({'Row_2', 'Col_11'}): ['SW42'], frozenset({'Col_3', 'Row_4'}): ['SW63'], frozenset({'Col_6', 'Row_1'}): ['SW22'], frozenset({'Row_0', 'Col_14'}): ['SW15'], frozenset({'Col_5', 'Row_2'}): ['SW36'], frozenset({'Row_2', 'Col_3'}): ['SW34'], frozenset({'Row_0', 'Col_4'}): ['SW5'], frozenset({'Row_3', 'Col_11'}): ['SW57'], frozenset({'Col_8', 'Row_4'}): ['SW68'], frozenset({'Col_6', 'Row_0'}): ['SW7'], frozenset({'Col_0', 'Row_2'}): ['SW31'], frozenset({'Row_1', 'Col_4'}): ['SW20'], frozenset({'Row_5', 'Col_1'}): ['SW74'], frozenset({'Row_3', 'Col_4'}): ['SW50'], frozenset({'Col_0', 'Row_0'}): ['SW1'], frozenset({'Row_1', 'Col_11'}): ['SW27'], frozenset({'Row_3', 'Col_13'}): ['SW59'], frozenset({'Row_5', 'Col_2'}): ['SW75'], frozenset({'Col_10', 'Row_4'}): ['SW70'], frozenset({'Col_9', 'Row_0'}): ['SW10'], frozenset({'Row_1', 'Col_1'}): ['SW17'], frozenset({'Col_6', 'Row_4'}): ['SW66'], frozenset({'Col_11', 'Row_4'}): ['SW71'], frozenset({'Col_9', 'Row_5'}): ['SW82'], frozenset({'Row_1', 'Col_14'}): ['SW30'], frozenset({'Row_3', 'Col_7'}): ['SW53'], frozenset({'Col_6', 'Row_2'}): ['SW37'], frozenset({'Row_2', 'Col_10'}): ['SW41'], frozenset({'Row_2', 'Col_9'}): ['SW40'], frozenset({'Row_3', 'Col_1'}): ['SW47'], frozenset({'Row_4', 'Col_4'}): ['SW64'], frozenset({'Col_12', 'Row_1'}): ['SW28'], frozenset({'Col_0', 'Row_5'}): ['SW73'], frozenset({'Row_4', 'Col_2'}): ['SW62'], frozenset({'Row_2', 'Col_13'}): ['SW44'], frozenset({'Col_8', 'Row_2'}): ['SW39'], frozenset({'Col_12', 'Row_0'}): ['SW13'], frozenset({'Col_12', 'Row_2'}): ['SW43'], frozenset({'Row_1', 'Col_3'}): ['SW19'], frozenset({'Row_3', 'Col_9'}): ['SW55'], frozenset({'Col_5', 'Row_4'}): ['SW65'], frozenset({'Col_12', 'Row_4'}): ['SW72'], frozenset({'Row_2', 'Col_2'}): ['SW33'], frozenset({'Row_2', 'Col_1'}): ['SW32'], frozenset({'Col_8', 'Row_0'}): ['SW9'], frozenset({'Row_2', 'Col_4'}): ['SW35'], frozenset({'Row_1', 'Col_9'}): ['SW25'], frozenset({'Row_1', 'Col_10'}): ['SW26'], frozenset({'Col_3', 'Row_0'}): ['SW4'], frozenset({'Col_5', 'Row_5'}): ['SW78'], frozenset({'Row_2', 'Col_14'}): ['SW45'], frozenset({'Row_3', 'Col_0'}): ['SW46'], frozenset({'Row_3', 'Col_6'}): ['SW52'], frozenset({'Row_3', 'Col_2'}): ['SW48'], frozenset({'Row_4', 'Col_1'}): ['SW61'], frozenset({'Row_3', 'Col_3'}): ['SW49'], frozenset({'Col_5', 'Row_0'}): ['SW6'], frozenset({'Col_7', 'Row_1'}): ['SW23'], frozenset({'Row_0', 'Col_1'}): ['SW2'], frozenset({'Col_5', 'Row_1'}): ['SW21'], frozenset({'Row_0', 'Col_2'}): ['SW3'], frozenset({'Col_7', 'Row_0'}): ['SW8'], frozenset({'Col_8', 'Row_5'}): ['SW81'], frozenset({'Col_0', 'Row_1'}): ['SW16'], frozenset({'Col_13', 'Row_0'}): ['SW14'], frozenset({'Col_8', 'Row_1'}): ['SW24'], frozenset({'Col_7', 'Row_4'}): ['SW67'], frozenset({'Col_7', 'Row_5'}): ['SW80'], frozenset({'Col_6', 'Row_5'}): ['SW79'], frozenset({'Row_3', 'Col_5'}): ['SW51'], frozenset({'Net-(D83-K)', 'USB_BOOT'}): ['SW84'], frozenset({'Row_1', 'Col_13'}): ['SW29'], frozenset({'Row_3', 'Col_12'}): ['SW58'], frozenset({'Col_0', 'Row_4'}): ['SW60'], frozenset({'Row_5', 'Col_4'}): ['SW77']})
+DEBUG: key_placer.py:145: Diodes by switch: {'SW39': ['D39'], 'SW40': ['D40'], 'SW75': ['D75'], 'SW11': ['D11'], 'SW63': ['D63'], 'SW14': ['D14'], 'SW49': ['D49'], 'SW15': ['D15'], 'SW7': ['D7'], 'SW77': ['D77'], 'SW64': ['D64'], 'SW8': ['D8'], 'SW53': ['D53'], 'SW34': ['D34'], 'SW27': ['D27'], 'SW82': ['D82'], 'SW66': ['D66'], 'SW6': ['D6'], 'SW81': ['D81'], 'SW24': ['D24'], 'SW28': ['D28'], 'SW25': ['D25'], 'SW60': ['D60'], 'SW57': ['D57'], 'SW2': ['D2'], 'SW32': ['D32'], 'SW44': ['D44'], 'SW36': ['D36'], 'SW20': ['D20'], 'SW22': ['D22'], 'SW71': ['D71'], 'SW61': ['D61'], 'SW4': ['D4'], 'SW78': ['D78'], 'SW54': ['D54'], 'SW18': ['D18'], 'SW12': ['D12'], 'SW70': ['D70'], 'SW55': ['D55'], 'SW79': ['D79'], 'SW74': ['D74'], 'SW48': ['D48'], 'SW31': ['D31'], 'SW65': ['D65'], 'SW80': ['D80'], 'SW5': ['D5'], 'SW47': ['D47'], 'SW58': ['D58'], 'SW19': ['D19'], 'SW67': ['D67'], 'SW21': ['D21'], 'SW10': ['D10'], 'SW73': ['D73'], 'SW33': ['D33'], 'SW17': ['D17'], 'SW76': ['D76'], 'SW9': ['D9'], 'SW1': ['D1'], 'SW16': ['D16'], 'SW51': ['D51'], 'SW41': ['D41'], 'SW69': ['D69'], 'SW56': ['D56'], 'SW42': ['D42'], 'SW30': ['D30'], 'SW13': ['D13'], 'SW50': ['D50'], 'SW46': ['D46'], 'SW59': ['D59'], 'SW43': ['D43'], 'SW45': ['D45'], 'SW52': ['D52'], 'SW26': ['D26'], 'SW38': ['D38'], 'SW23': ['D23'], 'SW35': ['D35'], 'SW62': ['D62'], 'SW37': ['D37'], 'SW68': ['D68'], 'SW3': ['D3'], 'SW72': ['D72'], 'SW29': ['D29'], 'SW84': ['D84']}
+INFO: kle_serial.py:931: User layout: [[{'c': '#ffffff'}, 'Esc', {'x': 0.25}, 'F1', 'F2', 'F3', 'F4', {'x': 0.25}, 'F5', 'F6', 'F7', 'F8', {'x': 0.25}, 'F9', 'F10', 'F11', 'F12', {'x': 0.25, 'a': 7}, '', {'x': 0.5, 'a': 4}, 'Del'], [{'y': 0.25}, '~\n`', '!\n1', '@\n2', '#\n3', '$\n4', '%\n5', '^\n6', '&\n7', '*\n8', '(\n9', ')\n0', '_\n-', '+\n=', {'w': 2}, 'Backspace', {'x': 0.5}, 'Home'], [{'w': 1.5}, 'Tab', 'Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P', '{\n[', '}\n]', {'w': 1.5}, '|\n\\', {'x': 0.5}, 'PgUp'], [{'w': 1.75}, 'Caps Lock', 'A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L', ':\n;', '"\n\'', {'w': 2.25}, 'Enter', {'x': 0.5}, 'PgDn'], [{'w': 2.25}, 'Shift', 'Z', 'X', 'C', 'V', 'B', 'N', 'M', '<\n,', '>\n.', '?\n/', {'w': 1.75}, 'Shift', {'x': 0.5}, '↑'], [{'w': 1.25}, 'Ctrl', 'Fn', {'w': 1.25}, 'Win', {'w': 1.25}, 'Alt', {'a': 7, 'w': 6.25}, '', {'a': 4}, 'Alt', {'w': 1.25}, 'Ctrl', {'x': 0.25}, '←', '↓', '→']]
+DEBUG: key_placer.py:724: Layout offset: (28575000, 28575000)
+DEBUG: kle_serial.py:990: Layout with: x_ortholinear_keys=22, y_ortholinear_keys=15, rotated_keys=0, encoders=0, iso_enters=0 and unrecognized_shape_keys=0
+DEBUG: kle_serial.py:1015: Layout tagged: [<KeyboardTag.ROW_STAGGERED: 2>]
+DEBUG: board_modifier.py:94: Setting SW1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW2 footprint position: (61912500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW3 footprint position: (80962500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW4 footprint position: (100012500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW5 footprint position: (119062500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW6 footprint position: (142875000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW7 footprint position: (161925000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW8 footprint position: (180975000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW9 footprint position: (200025000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW10 footprint position: (223837500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW11 footprint position: (242887500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW12 footprint position: (261937500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW13 footprint position: (280987500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW14 footprint position: (304800000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW15 footprint position: (333375000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW16 footprint position: (38100000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW17 footprint position: (57150000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW18 footprint position: (76200000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW19 footprint position: (95250000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW20 footprint position: (114300000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW21 footprint position: (133350000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW22 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW23 footprint position: (171450000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW24 footprint position: (190500000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW25 footprint position: (209550000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW26 footprint position: (228600000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW27 footprint position: (247650000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW28 footprint position: (266700000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW29 footprint position: (295275000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW30 footprint position: (333375000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW31 footprint position: (42862500, 80962500)
+DEBUG: board_modifier.py:94: Setting SW32 footprint position: (66675000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW33 footprint position: (85725000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW34 footprint position: (104775000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW35 footprint position: (123825000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW36 footprint position: (142875000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW37 footprint position: (161925000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW38 footprint position: (180975000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW39 footprint position: (200025000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW40 footprint position: (219075000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW41 footprint position: (238125000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW42 footprint position: (257175000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW43 footprint position: (276225000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW44 footprint position: (300037500, 80962500)
+DEBUG: board_modifier.py:94: Setting SW45 footprint position: (333375000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW46 footprint position: (45243750, 100012500)
+DEBUG: board_modifier.py:94: Setting SW47 footprint position: (71437500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW48 footprint position: (90487500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW49 footprint position: (109537500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW50 footprint position: (128587500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW51 footprint position: (147637500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW52 footprint position: (166687500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW53 footprint position: (185737500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW54 footprint position: (204787500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW55 footprint position: (223837500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW56 footprint position: (242887500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW57 footprint position: (261937500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW58 footprint position: (292893750, 100012500)
+DEBUG: board_modifier.py:94: Setting SW59 footprint position: (333375000, 100012500)
+DEBUG: board_modifier.py:94: Setting SW60 footprint position: (50006250, 119062500)
+DEBUG: board_modifier.py:94: Setting SW61 footprint position: (80962500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW62 footprint position: (100012500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW63 footprint position: (119062500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW64 footprint position: (138112500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW65 footprint position: (157162500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW66 footprint position: (176212500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW67 footprint position: (195262500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW68 footprint position: (214312500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW69 footprint position: (233362500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW70 footprint position: (252412500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW71 footprint position: (278606250, 119062500)
+DEBUG: board_modifier.py:94: Setting SW72 footprint position: (314325000, 119062500)
+DEBUG: board_modifier.py:94: Setting SW73 footprint position: (40481250, 138112500)
+DEBUG: board_modifier.py:94: Setting SW74 footprint position: (61912500, 138112500)
+DEBUG: board_modifier.py:94: Setting SW75 footprint position: (83343750, 138112500)
+DEBUG: board_modifier.py:94: Setting SW76 footprint position: (107156250, 138112500)
+DEBUG: board_modifier.py:94: Setting SW77 footprint position: (178593750, 138112500)
+DEBUG: board_modifier.py:94: Setting SW78 footprint position: (247650000, 138112500)
+DEBUG: board_modifier.py:94: Setting SW79 footprint position: (269081250, 138112500)
+DEBUG: board_modifier.py:94: Setting SW80 footprint position: (295275000, 138112500)
+DEBUG: board_modifier.py:94: Setting SW81 footprint position: (314325000, 138112500)
+DEBUG: board_modifier.py:94: Setting SW82 footprint position: (333375000, 138112500)
+INFO: key_placer.py:1078: Diode info: [ElementInfo(annotation_format='D{}', position_option=<PositionOption.CUSTOM: 'Custom'>, position=ElementPosition(x=5.08, y=4.03, orientation=90.0, side=<Side.BACK: 'Back'>), template_path='')]
+DEBUG: board_modifier.py:107: Getting SW1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:94: Setting D1 footprint position: (43180000, 42130000)
+DEBUG: board_modifier.py:107: Getting SW2 footprint position: (61912500, 38100000)
+DEBUG: board_modifier.py:94: Setting D2 footprint position: (66992500, 42130000)
+DEBUG: board_modifier.py:107: Getting SW3 footprint position: (80962500, 38100000)
+DEBUG: board_modifier.py:94: Setting D3 footprint position: (86042500, 42130000)
+DEBUG: board_modifier.py:107: Getting SW4 footprint position: (100012500, 38100000)
+DEBUG: board_modifier.py:94: Setting D4 footprint position: (105092500, 42130000)
+DEBUG: board_modifier.py:107: Getting SW5 footprint position: (119062500, 38100000)
+DEBUG: board_modifier.py:94: Setting D5 footprint position: (124142500, 42130000)
+DEBUG: board_modifier.py:107: Getting SW6 footprint position: (142875000, 38100000)
+DEBUG: board_modifier.py:94: Setting D6 footprint position: (147955000, 42130000)
+DEBUG: board_modifier.py:107: Getting SW7 footprint position: (161925000, 38100000)
+DEBUG: board_modifier.py:94: Setting D7 footprint position: (167005000, 42130000)
+DEBUG: board_modifier.py:107: Getting SW8 footprint position: (180975000, 38100000)
+DEBUG: board_modifier.py:94: Setting D8 footprint position: (186055000, 42130000)
+DEBUG: board_modifier.py:107: Getting SW9 footprint position: (200025000, 38100000)
+DEBUG: board_modifier.py:94: Setting D9 footprint position: (205105000, 42130000)
+DEBUG: board_modifier.py:107: Getting SW10 footprint position: (223837500, 38100000)
+DEBUG: board_modifier.py:94: Setting D10 footprint position: (228917500, 42130000)
+DEBUG: board_modifier.py:107: Getting SW11 footprint position: (242887500, 38100000)
+DEBUG: board_modifier.py:94: Setting D11 footprint position: (247967500, 42130000)
+DEBUG: board_modifier.py:107: Getting SW12 footprint position: (261937500, 38100000)
+DEBUG: board_modifier.py:94: Setting D12 footprint position: (267017500, 42130000)
+DEBUG: board_modifier.py:107: Getting SW13 footprint position: (280987500, 38100000)
+DEBUG: board_modifier.py:94: Setting D13 footprint position: (286067500, 42130000)
+DEBUG: board_modifier.py:107: Getting SW14 footprint position: (304800000, 38100000)
+DEBUG: board_modifier.py:94: Setting D14 footprint position: (309880000, 42130000)
+DEBUG: board_modifier.py:107: Getting SW15 footprint position: (333375000, 38100000)
+DEBUG: board_modifier.py:94: Setting D15 footprint position: (338455000, 42130000)
+DEBUG: board_modifier.py:107: Getting SW16 footprint position: (38100000, 61912500)
+DEBUG: board_modifier.py:94: Setting D16 footprint position: (43180000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW17 footprint position: (57150000, 61912500)
+DEBUG: board_modifier.py:94: Setting D17 footprint position: (62230000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW18 footprint position: (76200000, 61912500)
+DEBUG: board_modifier.py:94: Setting D18 footprint position: (81280000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW19 footprint position: (95250000, 61912500)
+DEBUG: board_modifier.py:94: Setting D19 footprint position: (100330000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW20 footprint position: (114300000, 61912500)
+DEBUG: board_modifier.py:94: Setting D20 footprint position: (119380000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW21 footprint position: (133350000, 61912500)
+DEBUG: board_modifier.py:94: Setting D21 footprint position: (138430000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW22 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:94: Setting D22 footprint position: (157480000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW23 footprint position: (171450000, 61912500)
+DEBUG: board_modifier.py:94: Setting D23 footprint position: (176530000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW24 footprint position: (190500000, 61912500)
+DEBUG: board_modifier.py:94: Setting D24 footprint position: (195580000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW25 footprint position: (209550000, 61912500)
+DEBUG: board_modifier.py:94: Setting D25 footprint position: (214630000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW26 footprint position: (228600000, 61912500)
+DEBUG: board_modifier.py:94: Setting D26 footprint position: (233680000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW27 footprint position: (247650000, 61912500)
+DEBUG: board_modifier.py:94: Setting D27 footprint position: (252730000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW28 footprint position: (266700000, 61912500)
+DEBUG: board_modifier.py:94: Setting D28 footprint position: (271780000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW29 footprint position: (295275000, 61912500)
+DEBUG: board_modifier.py:94: Setting D29 footprint position: (300355000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW30 footprint position: (333375000, 61912500)
+DEBUG: board_modifier.py:94: Setting D30 footprint position: (338455000, 65942500)
+DEBUG: board_modifier.py:107: Getting SW31 footprint position: (42862500, 80962500)
+DEBUG: board_modifier.py:94: Setting D31 footprint position: (47942500, 84992500)
+DEBUG: board_modifier.py:107: Getting SW32 footprint position: (66675000, 80962500)
+DEBUG: board_modifier.py:94: Setting D32 footprint position: (71755000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW33 footprint position: (85725000, 80962500)
+DEBUG: board_modifier.py:94: Setting D33 footprint position: (90805000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW34 footprint position: (104775000, 80962500)
+DEBUG: board_modifier.py:94: Setting D34 footprint position: (109855000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW35 footprint position: (123825000, 80962500)
+DEBUG: board_modifier.py:94: Setting D35 footprint position: (128905000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW36 footprint position: (142875000, 80962500)
+DEBUG: board_modifier.py:94: Setting D36 footprint position: (147955000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW37 footprint position: (161925000, 80962500)
+DEBUG: board_modifier.py:94: Setting D37 footprint position: (167005000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW38 footprint position: (180975000, 80962500)
+DEBUG: board_modifier.py:94: Setting D38 footprint position: (186055000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW39 footprint position: (200025000, 80962500)
+DEBUG: board_modifier.py:94: Setting D39 footprint position: (205105000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW40 footprint position: (219075000, 80962500)
+DEBUG: board_modifier.py:94: Setting D40 footprint position: (224155000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW41 footprint position: (238125000, 80962500)
+DEBUG: board_modifier.py:94: Setting D41 footprint position: (243205000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW42 footprint position: (257175000, 80962500)
+DEBUG: board_modifier.py:94: Setting D42 footprint position: (262255000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW43 footprint position: (276225000, 80962500)
+DEBUG: board_modifier.py:94: Setting D43 footprint position: (281305000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW44 footprint position: (300037500, 80962500)
+DEBUG: board_modifier.py:94: Setting D44 footprint position: (305117500, 84992500)
+DEBUG: board_modifier.py:107: Getting SW45 footprint position: (333375000, 80962500)
+DEBUG: board_modifier.py:94: Setting D45 footprint position: (338455000, 84992500)
+DEBUG: board_modifier.py:107: Getting SW46 footprint position: (45243750, 100012500)
+DEBUG: board_modifier.py:94: Setting D46 footprint position: (50323750, 104042500)
+DEBUG: board_modifier.py:107: Getting SW47 footprint position: (71437500, 100012500)
+DEBUG: board_modifier.py:94: Setting D47 footprint position: (76517500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW48 footprint position: (90487500, 100012500)
+DEBUG: board_modifier.py:94: Setting D48 footprint position: (95567500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW49 footprint position: (109537500, 100012500)
+DEBUG: board_modifier.py:94: Setting D49 footprint position: (114617500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW50 footprint position: (128587500, 100012500)
+DEBUG: board_modifier.py:94: Setting D50 footprint position: (133667500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW51 footprint position: (147637500, 100012500)
+DEBUG: board_modifier.py:94: Setting D51 footprint position: (152717500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW52 footprint position: (166687500, 100012500)
+DEBUG: board_modifier.py:94: Setting D52 footprint position: (171767500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW53 footprint position: (185737500, 100012500)
+DEBUG: board_modifier.py:94: Setting D53 footprint position: (190817500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW54 footprint position: (204787500, 100012500)
+DEBUG: board_modifier.py:94: Setting D54 footprint position: (209867500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW55 footprint position: (223837500, 100012500)
+DEBUG: board_modifier.py:94: Setting D55 footprint position: (228917500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW56 footprint position: (242887500, 100012500)
+DEBUG: board_modifier.py:94: Setting D56 footprint position: (247967500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW57 footprint position: (261937500, 100012500)
+DEBUG: board_modifier.py:94: Setting D57 footprint position: (267017500, 104042500)
+DEBUG: board_modifier.py:107: Getting SW58 footprint position: (292893750, 100012500)
+DEBUG: board_modifier.py:94: Setting D58 footprint position: (297973750, 104042500)
+DEBUG: board_modifier.py:107: Getting SW59 footprint position: (333375000, 100012500)
+DEBUG: board_modifier.py:94: Setting D59 footprint position: (338455000, 104042500)
+DEBUG: board_modifier.py:107: Getting SW60 footprint position: (50006250, 119062500)
+DEBUG: board_modifier.py:94: Setting D60 footprint position: (55086250, 123092500)
+DEBUG: board_modifier.py:107: Getting SW61 footprint position: (80962500, 119062500)
+DEBUG: board_modifier.py:94: Setting D61 footprint position: (86042500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW62 footprint position: (100012500, 119062500)
+DEBUG: board_modifier.py:94: Setting D62 footprint position: (105092500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW63 footprint position: (119062500, 119062500)
+DEBUG: board_modifier.py:94: Setting D63 footprint position: (124142500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW64 footprint position: (138112500, 119062500)
+DEBUG: board_modifier.py:94: Setting D64 footprint position: (143192500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW65 footprint position: (157162500, 119062500)
+DEBUG: board_modifier.py:94: Setting D65 footprint position: (162242500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW66 footprint position: (176212500, 119062500)
+DEBUG: board_modifier.py:94: Setting D66 footprint position: (181292500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW67 footprint position: (195262500, 119062500)
+DEBUG: board_modifier.py:94: Setting D67 footprint position: (200342500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW68 footprint position: (214312500, 119062500)
+DEBUG: board_modifier.py:94: Setting D68 footprint position: (219392500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW69 footprint position: (233362500, 119062500)
+DEBUG: board_modifier.py:94: Setting D69 footprint position: (238442500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW70 footprint position: (252412500, 119062500)
+DEBUG: board_modifier.py:94: Setting D70 footprint position: (257492500, 123092500)
+DEBUG: board_modifier.py:107: Getting SW71 footprint position: (278606250, 119062500)
+DEBUG: board_modifier.py:94: Setting D71 footprint position: (283686250, 123092500)
+DEBUG: board_modifier.py:107: Getting SW72 footprint position: (314325000, 119062500)
+DEBUG: board_modifier.py:94: Setting D72 footprint position: (319405000, 123092500)
+DEBUG: board_modifier.py:107: Getting SW73 footprint position: (40481250, 138112500)
+DEBUG: board_modifier.py:94: Setting D73 footprint position: (45561250, 142142500)
+DEBUG: board_modifier.py:107: Getting SW74 footprint position: (61912500, 138112500)
+DEBUG: board_modifier.py:94: Setting D74 footprint position: (66992500, 142142500)
+DEBUG: board_modifier.py:107: Getting SW75 footprint position: (83343750, 138112500)
+DEBUG: board_modifier.py:94: Setting D75 footprint position: (88423750, 142142500)
+DEBUG: board_modifier.py:107: Getting SW76 footprint position: (107156250, 138112500)
+DEBUG: board_modifier.py:94: Setting D76 footprint position: (112236250, 142142500)
+DEBUG: board_modifier.py:107: Getting SW77 footprint position: (178593750, 138112500)
+DEBUG: board_modifier.py:94: Setting D77 footprint position: (183673750, 142142500)
+DEBUG: board_modifier.py:107: Getting SW78 footprint position: (247650000, 138112500)
+DEBUG: board_modifier.py:94: Setting D78 footprint position: (252730000, 142142500)
+DEBUG: board_modifier.py:107: Getting SW79 footprint position: (269081250, 138112500)
+DEBUG: board_modifier.py:94: Setting D79 footprint position: (274161250, 142142500)
+DEBUG: board_modifier.py:107: Getting SW80 footprint position: (295275000, 138112500)
+DEBUG: board_modifier.py:94: Setting D80 footprint position: (300355000, 142142500)
+DEBUG: board_modifier.py:107: Getting SW81 footprint position: (314325000, 138112500)
+DEBUG: board_modifier.py:94: Setting D81 footprint position: (319405000, 142142500)
+DEBUG: board_modifier.py:107: Getting SW82 footprint position: (333375000, 138112500)
+DEBUG: board_modifier.py:94: Setting D82 footprint position: (338455000, 142142500)
+DEBUG: board_modifier.py:107: Getting SW84 footprint position: (200000000, 183529000)
+DEBUG: board_modifier.py:94: Setting D84 footprint position: (205080000, 187559000)
+DEBUG: key_placer.py:854: Placing additional elements for SW69
+DEBUG: board_modifier.py:107: Getting SW69 footprint position: (233362500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST69 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW11
+DEBUG: board_modifier.py:107: Getting SW11 footprint position: (242887500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST11 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW12
+DEBUG: board_modifier.py:107: Getting SW12 footprint position: (261937500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST12 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW56
+DEBUG: board_modifier.py:107: Getting SW56 footprint position: (242887500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST56 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW38
+DEBUG: board_modifier.py:107: Getting SW38 footprint position: (180975000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST38 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW76
+DEBUG: board_modifier.py:107: Getting SW76 footprint position: (107156250, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST76 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW18
+DEBUG: board_modifier.py:107: Getting SW18 footprint position: (76200000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST18 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW54
+DEBUG: board_modifier.py:107: Getting SW54 footprint position: (204787500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST54 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW42
+DEBUG: board_modifier.py:107: Getting SW42 footprint position: (257175000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST42 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW63
+DEBUG: board_modifier.py:107: Getting SW63 footprint position: (119062500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST63 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW22
+DEBUG: board_modifier.py:107: Getting SW22 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST22 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW15
+DEBUG: board_modifier.py:107: Getting SW15 footprint position: (333375000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST15 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW36
+DEBUG: board_modifier.py:107: Getting SW36 footprint position: (142875000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST36 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW34
+DEBUG: board_modifier.py:107: Getting SW34 footprint position: (104775000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST34 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW5
+DEBUG: board_modifier.py:107: Getting SW5 footprint position: (119062500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST5 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW57
+DEBUG: board_modifier.py:107: Getting SW57 footprint position: (261937500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST57 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW68
+DEBUG: board_modifier.py:107: Getting SW68 footprint position: (214312500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST68 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW7
+DEBUG: board_modifier.py:107: Getting SW7 footprint position: (161925000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST7 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW31
+DEBUG: board_modifier.py:107: Getting SW31 footprint position: (42862500, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST31 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW20
+DEBUG: board_modifier.py:107: Getting SW20 footprint position: (114300000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST20 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW74
+DEBUG: board_modifier.py:107: Getting SW74 footprint position: (61912500, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST74 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW50
+DEBUG: board_modifier.py:107: Getting SW50 footprint position: (128587500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST50 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW1
+DEBUG: board_modifier.py:107: Getting SW1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST1 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW27
+DEBUG: board_modifier.py:107: Getting SW27 footprint position: (247650000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST27 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW59
+DEBUG: board_modifier.py:107: Getting SW59 footprint position: (333375000, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST59 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW75
+DEBUG: board_modifier.py:107: Getting SW75 footprint position: (83343750, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST75 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW70
+DEBUG: board_modifier.py:107: Getting SW70 footprint position: (252412500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST70 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW10
+DEBUG: board_modifier.py:107: Getting SW10 footprint position: (223837500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST10 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW17
+DEBUG: board_modifier.py:107: Getting SW17 footprint position: (57150000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST17 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW66
+DEBUG: board_modifier.py:107: Getting SW66 footprint position: (176212500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST66 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW71
+DEBUG: board_modifier.py:107: Getting SW71 footprint position: (278606250, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST71 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW82
+DEBUG: board_modifier.py:107: Getting SW82 footprint position: (333375000, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST82 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW30
+DEBUG: board_modifier.py:107: Getting SW30 footprint position: (333375000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST30 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW53
+DEBUG: board_modifier.py:107: Getting SW53 footprint position: (185737500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST53 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW37
+DEBUG: board_modifier.py:107: Getting SW37 footprint position: (161925000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST37 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW41
+DEBUG: board_modifier.py:107: Getting SW41 footprint position: (238125000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST41 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW40
+DEBUG: board_modifier.py:107: Getting SW40 footprint position: (219075000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST40 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW47
+DEBUG: board_modifier.py:107: Getting SW47 footprint position: (71437500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST47 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW64
+DEBUG: board_modifier.py:107: Getting SW64 footprint position: (138112500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST64 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW28
+DEBUG: board_modifier.py:107: Getting SW28 footprint position: (266700000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST28 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW73
+DEBUG: board_modifier.py:107: Getting SW73 footprint position: (40481250, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST73 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW62
+DEBUG: board_modifier.py:107: Getting SW62 footprint position: (100012500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST62 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW44
+DEBUG: board_modifier.py:107: Getting SW44 footprint position: (300037500, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST44 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW39
+DEBUG: board_modifier.py:107: Getting SW39 footprint position: (200025000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST39 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW13
+DEBUG: board_modifier.py:107: Getting SW13 footprint position: (280987500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST13 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW43
+DEBUG: board_modifier.py:107: Getting SW43 footprint position: (276225000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST43 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW19
+DEBUG: board_modifier.py:107: Getting SW19 footprint position: (95250000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST19 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW55
+DEBUG: board_modifier.py:107: Getting SW55 footprint position: (223837500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST55 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW65
+DEBUG: board_modifier.py:107: Getting SW65 footprint position: (157162500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST65 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW72
+DEBUG: board_modifier.py:107: Getting SW72 footprint position: (314325000, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST72 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW33
+DEBUG: board_modifier.py:107: Getting SW33 footprint position: (85725000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST33 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW32
+DEBUG: board_modifier.py:107: Getting SW32 footprint position: (66675000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST32 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW9
+DEBUG: board_modifier.py:107: Getting SW9 footprint position: (200025000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST9 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW35
+DEBUG: board_modifier.py:107: Getting SW35 footprint position: (123825000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST35 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW25
+DEBUG: board_modifier.py:107: Getting SW25 footprint position: (209550000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST25 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW26
+DEBUG: board_modifier.py:107: Getting SW26 footprint position: (228600000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST26 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW4
+DEBUG: board_modifier.py:107: Getting SW4 footprint position: (100012500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST4 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW78
+DEBUG: board_modifier.py:107: Getting SW78 footprint position: (247650000, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST78 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW45
+DEBUG: board_modifier.py:107: Getting SW45 footprint position: (333375000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST45 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW46
+DEBUG: board_modifier.py:107: Getting SW46 footprint position: (45243750, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST46 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW52
+DEBUG: board_modifier.py:107: Getting SW52 footprint position: (166687500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST52 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW48
+DEBUG: board_modifier.py:107: Getting SW48 footprint position: (90487500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST48 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW61
+DEBUG: board_modifier.py:107: Getting SW61 footprint position: (80962500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST61 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW49
+DEBUG: board_modifier.py:107: Getting SW49 footprint position: (109537500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST49 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW6
+DEBUG: board_modifier.py:107: Getting SW6 footprint position: (142875000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST6 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW23
+DEBUG: board_modifier.py:107: Getting SW23 footprint position: (171450000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST23 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW2
+DEBUG: board_modifier.py:107: Getting SW2 footprint position: (61912500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST2 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW21
+DEBUG: board_modifier.py:107: Getting SW21 footprint position: (133350000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST21 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW3
+DEBUG: board_modifier.py:107: Getting SW3 footprint position: (80962500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST3 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW8
+DEBUG: board_modifier.py:107: Getting SW8 footprint position: (180975000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST8 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW81
+DEBUG: board_modifier.py:107: Getting SW81 footprint position: (314325000, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST81 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW16
+DEBUG: board_modifier.py:107: Getting SW16 footprint position: (38100000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST16 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW14
+DEBUG: board_modifier.py:107: Getting SW14 footprint position: (304800000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST14 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW24
+DEBUG: board_modifier.py:107: Getting SW24 footprint position: (190500000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST24 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW67
+DEBUG: board_modifier.py:107: Getting SW67 footprint position: (195262500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST67 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW80
+DEBUG: board_modifier.py:107: Getting SW80 footprint position: (295275000, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST80 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW79
+DEBUG: board_modifier.py:107: Getting SW79 footprint position: (269081250, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST79 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW51
+DEBUG: board_modifier.py:107: Getting SW51 footprint position: (147637500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST51 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW84
+DEBUG: board_modifier.py:107: Getting SW84 footprint position: (200000000, 183529000)
+DEBUG: board_modifier.py:84: Searching for optional ST84 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW29
+DEBUG: board_modifier.py:107: Getting SW29 footprint position: (295275000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST29 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW58
+DEBUG: board_modifier.py:107: Getting SW58 footprint position: (292893750, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST58 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW60
+DEBUG: board_modifier.py:107: Getting SW60 footprint position: (50006250, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST60 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for SW77
+DEBUG: board_modifier.py:107: Getting SW77 footprint position: (178593750, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST77 footprint in /home/micah/Documents/Hack Club/retro-75-kb/pcb/retro-75/retro-75.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:486: Routing SW69 with D69
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW69:2' at (239377500, 113982500) with pad 'D69:2' at (238442500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(239377500, 113982500), (239377500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(239377500, 113982500), (238442500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(238442500, 114917500), (238442500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW11 with D11
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW11:2' at (248902500, 33020000) with pad 'D11:2' at (247967500, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(248902500, 33020000), (248902500, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(248902500, 33020000), (247967500, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(247967500, 33955000), (247967500, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW12 with D12
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW12:2' at (267952500, 33020000) with pad 'D12:2' at (267017500, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(267952500, 33020000), (267952500, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(267952500, 33020000), (267017500, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(267017500, 33955000), (267017500, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW56 with D56
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW56:2' at (248902500, 94932500) with pad 'D56:2' at (247967500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(248902500, 94932500), (248902500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(248902500, 94932500), (247967500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(247967500, 95867500), (247967500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW38 with D38
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW38:2' at (186990000, 75882500) with pad 'D38:2' at (186055000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(186990000, 75882500), (186990000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(186990000, 75882500), (186055000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(186055000, 76817500), (186055000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW76 with D76
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW76:2' at (113171250, 133032500) with pad 'D76:2' at (112236250, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(113171250, 133032500), (113171250, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(113171250, 133032500), (112236250, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(112236250, 133967500), (112236250, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW18 with D18
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW18:2' at (82215000, 56832500) with pad 'D18:2' at (81280000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(82215000, 56832500), (82215000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(82215000, 56832500), (81280000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(81280000, 57767500), (81280000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW54 with D54
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW54:2' at (210802500, 94932500) with pad 'D54:2' at (209867500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(210802500, 94932500), (210802500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(210802500, 94932500), (209867500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(209867500, 95867500), (209867500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW42 with D42
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW42:2' at (263190000, 75882500) with pad 'D42:2' at (262255000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(263190000, 75882500), (263190000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(263190000, 75882500), (262255000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(262255000, 76817500), (262255000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW63 with D63
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW63:2' at (125077500, 113982500) with pad 'D63:2' at (124142500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(125077500, 113982500), (125077500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(125077500, 113982500), (124142500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(124142500, 114917500), (124142500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW22 with D22
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW22:2' at (158415000, 56832500) with pad 'D22:2' at (157480000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(158415000, 56832500), (158415000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(158415000, 56832500), (157480000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(157480000, 57767500), (157480000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW15 with D15
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW15:2' at (339390000, 33020000) with pad 'D15:2' at (338455000, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 33020000), (339390000, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 33020000), (338455000, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(338455000, 33955000), (338455000, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW36 with D36
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW36:2' at (148890000, 75882500) with pad 'D36:2' at (147955000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(148890000, 75882500), (148890000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(148890000, 75882500), (147955000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(147955000, 76817500), (147955000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW34 with D34
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW34:2' at (110790000, 75882500) with pad 'D34:2' at (109855000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(110790000, 75882500), (110790000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(110790000, 75882500), (109855000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(109855000, 76817500), (109855000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW5 with D5
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW5:2' at (125077500, 33020000) with pad 'D5:2' at (124142500, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(125077500, 33020000), (125077500, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(125077500, 33020000), (124142500, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(124142500, 33955000), (124142500, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW57 with D57
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW57:2' at (267952500, 94932500) with pad 'D57:2' at (267017500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(267952500, 94932500), (267952500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(267952500, 94932500), (267017500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(267017500, 95867500), (267017500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW68 with D68
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW68:2' at (220327500, 113982500) with pad 'D68:2' at (219392500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(220327500, 113982500), (220327500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(220327500, 113982500), (219392500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(219392500, 114917500), (219392500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW7 with D7
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW7:2' at (167940000, 33020000) with pad 'D7:2' at (167005000, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(167940000, 33020000), (167940000, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(167940000, 33020000), (167005000, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(167005000, 33955000), (167005000, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW31 with D31
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW31:2' at (48877500, 75882500) with pad 'D31:2' at (47942500, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(48877500, 75882500), (48877500, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(48877500, 75882500), (47942500, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(47942500, 76817500), (47942500, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW20 with D20
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW20:2' at (120315000, 56832500) with pad 'D20:2' at (119380000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(120315000, 56832500), (120315000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(120315000, 56832500), (119380000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(119380000, 57767500), (119380000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW74 with D74
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW74:2' at (67927500, 133032500) with pad 'D74:2' at (66992500, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(67927500, 133032500), (67927500, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(67927500, 133032500), (66992500, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(66992500, 133967500), (66992500, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW50 with D50
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW50:2' at (134602500, 94932500) with pad 'D50:2' at (133667500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(134602500, 94932500), (134602500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(134602500, 94932500), (133667500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(133667500, 95867500), (133667500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW1 with D1
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW1:2' at (44115000, 33020000) with pad 'D1:2' at (43180000, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(44115000, 33020000), (44115000, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(44115000, 33020000), (43180000, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(43180000, 33955000), (43180000, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW27 with D27
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW27:2' at (253665000, 56832500) with pad 'D27:2' at (252730000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(253665000, 56832500), (253665000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(253665000, 56832500), (252730000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(252730000, 57767500), (252730000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW59 with D59
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW59:2' at (339390000, 94932500) with pad 'D59:2' at (338455000, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 94932500), (339390000, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 94932500), (338455000, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(338455000, 95867500), (338455000, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW75 with D75
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW75:2' at (89358750, 133032500) with pad 'D75:2' at (88423750, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(89358750, 133032500), (89358750, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(89358750, 133032500), (88423750, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(88423750, 133967500), (88423750, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW70 with D70
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW70:2' at (258427500, 113982500) with pad 'D70:2' at (257492500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(258427500, 113982500), (258427500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(258427500, 113982500), (257492500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(257492500, 114917500), (257492500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW10 with D10
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW10:2' at (229852500, 33020000) with pad 'D10:2' at (228917500, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(229852500, 33020000), (229852500, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(229852500, 33020000), (228917500, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(228917500, 33955000), (228917500, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW17 with D17
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW17:2' at (63165000, 56832500) with pad 'D17:2' at (62230000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(63165000, 56832500), (63165000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(63165000, 56832500), (62230000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(62230000, 57767500), (62230000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW66 with D66
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW66:2' at (182227500, 113982500) with pad 'D66:2' at (181292500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(182227500, 113982500), (182227500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(182227500, 113982500), (181292500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(181292500, 114917500), (181292500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW71 with D71
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW71:2' at (284621250, 113982500) with pad 'D71:2' at (283686250, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(284621250, 113982500), (284621250, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(284621250, 113982500), (283686250, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(283686250, 114917500), (283686250, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW82 with D82
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW82:2' at (339390000, 133032500) with pad 'D82:2' at (338455000, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 133032500), (339390000, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 133032500), (338455000, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(338455000, 133967500), (338455000, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW30 with D30
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW30:2' at (339390000, 56832500) with pad 'D30:2' at (338455000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 56832500), (339390000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 56832500), (338455000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(338455000, 57767500), (338455000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW53 with D53
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW53:2' at (191752500, 94932500) with pad 'D53:2' at (190817500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(191752500, 94932500), (191752500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(191752500, 94932500), (190817500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(190817500, 95867500), (190817500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW37 with D37
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW37:2' at (167940000, 75882500) with pad 'D37:2' at (167005000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(167940000, 75882500), (167940000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(167940000, 75882500), (167005000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(167005000, 76817500), (167005000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW41 with D41
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW41:2' at (244140000, 75882500) with pad 'D41:2' at (243205000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(244140000, 75882500), (244140000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(244140000, 75882500), (243205000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(243205000, 76817500), (243205000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW40 with D40
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW40:2' at (225090000, 75882500) with pad 'D40:2' at (224155000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(225090000, 75882500), (225090000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(225090000, 75882500), (224155000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(224155000, 76817500), (224155000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW47 with D47
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW47:2' at (77452500, 94932500) with pad 'D47:2' at (76517500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(77452500, 94932500), (77452500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(77452500, 94932500), (76517500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(76517500, 95867500), (76517500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW64 with D64
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW64:2' at (144127500, 113982500) with pad 'D64:2' at (143192500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(144127500, 113982500), (144127500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(144127500, 113982500), (143192500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(143192500, 114917500), (143192500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW28 with D28
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW28:2' at (272715000, 56832500) with pad 'D28:2' at (271780000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(272715000, 56832500), (272715000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(272715000, 56832500), (271780000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(271780000, 57767500), (271780000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW73 with D73
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW73:2' at (46496250, 133032500) with pad 'D73:2' at (45561250, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(46496250, 133032500), (46496250, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(46496250, 133032500), (45561250, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(45561250, 133967500), (45561250, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW62 with D62
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW62:2' at (106027500, 113982500) with pad 'D62:2' at (105092500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(106027500, 113982500), (106027500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(106027500, 113982500), (105092500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(105092500, 114917500), (105092500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW44 with D44
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW44:2' at (306052500, 75882500) with pad 'D44:2' at (305117500, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(306052500, 75882500), (306052500, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(306052500, 75882500), (305117500, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(305117500, 76817500), (305117500, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW39 with D39
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW39:2' at (206040000, 75882500) with pad 'D39:2' at (205105000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(206040000, 75882500), (206040000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(206040000, 75882500), (205105000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(205105000, 76817500), (205105000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW13 with D13
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW13:2' at (287002500, 33020000) with pad 'D13:2' at (286067500, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(287002500, 33020000), (287002500, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(287002500, 33020000), (286067500, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(286067500, 33955000), (286067500, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW43 with D43
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW43:2' at (282240000, 75882500) with pad 'D43:2' at (281305000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(282240000, 75882500), (282240000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(282240000, 75882500), (281305000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(281305000, 76817500), (281305000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW19 with D19
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW19:2' at (101265000, 56832500) with pad 'D19:2' at (100330000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(101265000, 56832500), (101265000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(101265000, 56832500), (100330000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(100330000, 57767500), (100330000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW55 with D55
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW55:2' at (229852500, 94932500) with pad 'D55:2' at (228917500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(229852500, 94932500), (229852500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(229852500, 94932500), (228917500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(228917500, 95867500), (228917500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW65 with D65
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW65:2' at (163177500, 113982500) with pad 'D65:2' at (162242500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(163177500, 113982500), (163177500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(163177500, 113982500), (162242500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(162242500, 114917500), (162242500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW72 with D72
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW72:2' at (320340000, 113982500) with pad 'D72:2' at (319405000, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(320340000, 113982500), (320340000, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(320340000, 113982500), (319405000, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(319405000, 114917500), (319405000, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW33 with D33
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW33:2' at (91740000, 75882500) with pad 'D33:2' at (90805000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(91740000, 75882500), (91740000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(91740000, 75882500), (90805000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(90805000, 76817500), (90805000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW32 with D32
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW32:2' at (72690000, 75882500) with pad 'D32:2' at (71755000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(72690000, 75882500), (72690000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(72690000, 75882500), (71755000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(71755000, 76817500), (71755000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW9 with D9
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW9:2' at (206040000, 33020000) with pad 'D9:2' at (205105000, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(206040000, 33020000), (206040000, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(206040000, 33020000), (205105000, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(205105000, 33955000), (205105000, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW35 with D35
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW35:2' at (129840000, 75882500) with pad 'D35:2' at (128905000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(129840000, 75882500), (129840000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(129840000, 75882500), (128905000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(128905000, 76817500), (128905000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW25 with D25
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW25:2' at (215565000, 56832500) with pad 'D25:2' at (214630000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(215565000, 56832500), (215565000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(215565000, 56832500), (214630000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(214630000, 57767500), (214630000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW26 with D26
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW26:2' at (234615000, 56832500) with pad 'D26:2' at (233680000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(234615000, 56832500), (234615000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(234615000, 56832500), (233680000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(233680000, 57767500), (233680000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW4 with D4
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW4:2' at (106027500, 33020000) with pad 'D4:2' at (105092500, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(106027500, 33020000), (106027500, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(106027500, 33020000), (105092500, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(105092500, 33955000), (105092500, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW78 with D78
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW78:2' at (253665000, 133032500) with pad 'D78:2' at (252730000, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(253665000, 133032500), (253665000, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(253665000, 133032500), (252730000, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(252730000, 133967500), (252730000, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW45 with D45
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW45:2' at (339390000, 75882500) with pad 'D45:2' at (338455000, 83342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 75882500), (339390000, 82407500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(339390000, 75882500), (338455000, 76817500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(338455000, 76817500), (338455000, 83342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW46 with D46
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW46:2' at (51258750, 94932500) with pad 'D46:2' at (50323750, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(51258750, 94932500), (51258750, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(51258750, 94932500), (50323750, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(50323750, 95867500), (50323750, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW52 with D52
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW52:2' at (172702500, 94932500) with pad 'D52:2' at (171767500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(172702500, 94932500), (172702500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(172702500, 94932500), (171767500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(171767500, 95867500), (171767500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW48 with D48
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW48:2' at (96502500, 94932500) with pad 'D48:2' at (95567500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(96502500, 94932500), (96502500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(96502500, 94932500), (95567500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(95567500, 95867500), (95567500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW61 with D61
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW61:2' at (86977500, 113982500) with pad 'D61:2' at (86042500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(86977500, 113982500), (86977500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(86977500, 113982500), (86042500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(86042500, 114917500), (86042500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW49 with D49
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW49:2' at (115552500, 94932500) with pad 'D49:2' at (114617500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(115552500, 94932500), (115552500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(115552500, 94932500), (114617500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(114617500, 95867500), (114617500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW6 with D6
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW6:2' at (148890000, 33020000) with pad 'D6:2' at (147955000, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(148890000, 33020000), (148890000, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(148890000, 33020000), (147955000, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(147955000, 33955000), (147955000, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW23 with D23
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW23:2' at (177465000, 56832500) with pad 'D23:2' at (176530000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(177465000, 56832500), (177465000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(177465000, 56832500), (176530000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(176530000, 57767500), (176530000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW2 with D2
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW2:2' at (67927500, 33020000) with pad 'D2:2' at (66992500, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(67927500, 33020000), (67927500, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(67927500, 33020000), (66992500, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(66992500, 33955000), (66992500, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW21 with D21
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW21:2' at (139365000, 56832500) with pad 'D21:2' at (138430000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(139365000, 56832500), (139365000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(139365000, 56832500), (138430000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(138430000, 57767500), (138430000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW3 with D3
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW3:2' at (86977500, 33020000) with pad 'D3:2' at (86042500, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(86977500, 33020000), (86977500, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(86977500, 33020000), (86042500, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(86042500, 33955000), (86042500, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW8 with D8
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW8:2' at (186990000, 33020000) with pad 'D8:2' at (186055000, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(186990000, 33020000), (186990000, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(186990000, 33020000), (186055000, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(186055000, 33955000), (186055000, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW81 with D81
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW81:2' at (320340000, 133032500) with pad 'D81:2' at (319405000, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(320340000, 133032500), (320340000, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(320340000, 133032500), (319405000, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(319405000, 133967500), (319405000, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW16 with D16
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW16:2' at (44115000, 56832500) with pad 'D16:2' at (43180000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(44115000, 56832500), (44115000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(44115000, 56832500), (43180000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(43180000, 57767500), (43180000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW14 with D14
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW14:2' at (310815000, 33020000) with pad 'D14:2' at (309880000, 40480000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(310815000, 33020000), (310815000, 39545000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(310815000, 33020000), (309880000, 33955000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(309880000, 33955000), (309880000, 40480000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW24 with D24
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW24:2' at (196515000, 56832500) with pad 'D24:2' at (195580000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(196515000, 56832500), (196515000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(196515000, 56832500), (195580000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(195580000, 57767500), (195580000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW67 with D67
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW67:2' at (201277500, 113982500) with pad 'D67:2' at (200342500, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(201277500, 113982500), (201277500, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(201277500, 113982500), (200342500, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(200342500, 114917500), (200342500, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW80 with D80
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW80:2' at (301290000, 133032500) with pad 'D80:2' at (300355000, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(301290000, 133032500), (301290000, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(301290000, 133032500), (300355000, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(300355000, 133967500), (300355000, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW79 with D79
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW79:2' at (275096250, 133032500) with pad 'D79:2' at (274161250, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(275096250, 133032500), (275096250, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(275096250, 133032500), (274161250, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(274161250, 133967500), (274161250, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW51 with D51
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW51:2' at (153652500, 94932500) with pad 'D51:2' at (152717500, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(153652500, 94932500), (153652500, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(153652500, 94932500), (152717500, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(152717500, 95867500), (152717500, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW84 with D84
+INFO: key_placer.py:488: Using internal autorouter method
+WARNING: board_modifier.py:537: Could not route pads, no common layers found
+INFO: key_placer.py:486: Routing SW29 with D29
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW29:2' at (301290000, 56832500) with pad 'D29:2' at (300355000, 64292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(301290000, 56832500), (301290000, 63357500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(301290000, 56832500), (300355000, 57767500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(300355000, 57767500), (300355000, 64292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW58 with D58
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW58:2' at (298908750, 94932500) with pad 'D58:2' at (297973750, 102392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(298908750, 94932500), (298908750, 101457500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(298908750, 94932500), (297973750, 95867500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(297973750, 95867500), (297973750, 102392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW60 with D60
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW60:2' at (56021250, 113982500) with pad 'D60:2' at (55086250, 121442500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(56021250, 113982500), (56021250, 120507500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(56021250, 113982500), (55086250, 114917500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(55086250, 114917500), (55086250, 121442500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing SW77 with D77
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'SW77:2' at (184608750, 133032500) with pad 'D77:2' at (183673750, 140492500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(184608750, 133032500), (184608750, 139557500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(184608750, 133032500), (183673750, 133967500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(183673750, 133967500), (183673750, 140492500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:520: Removing dangling tracks
+INFO: key_placer.py:532: Removing 1e1a1915-3699-434f-a70a-3a4b28109f29
+INFO: key_placer.py:532: Removing 31fa9b9a-6a54-4a5b-bcc9-f1f49d62adba
+INFO: key_placer.py:532: Removing a770dc95-3f89-4b56-8366-84ea6ab0eea1
+INFO: key_placer.py:532: Removing 772e02dc-6421-4d7f-9caf-c9ce7d001b70
+INFO: key_placer.py:532: Removing 8277b381-718d-4f25-b726-9b5351b3ed5b
+INFO: key_placer.py:532: Removing 24d97860-2e28-4ccb-8a0f-74bfc0abc24d
+INFO: key_placer.py:532: Removing 5f9e6f04-27e3-446f-bbdc-b5c47edb9631
+INFO: key_placer.py:532: Removing 14ad50f5-adb8-44a0-a6b9-9d8bccd19134
+INFO: key_placer.py:532: Removing 5ae556d0-943f-430c-a624-05cfaf77dad4
+INFO: key_placer.py:532: Removing 6bc7929e-b7ac-4163-92db-973de476427c
+INFO: key_placer.py:532: Removing 65b66d9c-a100-4a09-8fe7-51a032e4c954
+INFO: key_placer.py:532: Removing 04a5d138-5479-418b-8612-aee91bbc35d6
+INFO: key_placer.py:532: Removing ea0e482d-f8a5-4fa8-b8fa-fd9142bd9c89
+INFO: key_placer.py:532: Removing 9ebb0fb3-0cae-42bf-a829-62585a65fe62
+INFO: key_placer.py:532: Removing 7fa93735-22d3-48c4-82da-fd56f8c97016
+INFO: key_placer.py:532: Removing 0e468409-aa3a-43ae-b10b-ecc19b6c054a
+INFO: key_placer.py:532: Removing 2bc63a2c-fbc2-443b-9ea7-574c741515b9
+INFO: key_placer.py:532: Removing d02585d8-19fc-48e2-a3c1-abea4e0c6c24
+INFO: key_placer.py:532: Removing ee8754d8-5266-487e-be51-502f37f5c097
+INFO: key_placer.py:532: Removing 116a36a5-de1b-4559-9762-3d50816132b0
+INFO: key_placer.py:532: Removing 6e9c820c-f837-464a-911d-a00b264f3b34
+INFO: key_placer.py:532: Removing 77c84972-f261-4537-af64-2a38566fbe7c
+INFO: key_placer.py:532: Removing 38c5054f-f452-4bf3-9c4f-53429abdaed5
+INFO: key_placer.py:532: Removing eed381a3-ca98-4efe-8fc6-f38b7cd71364
+INFO: key_placer.py:532: Removing 8ede0d2e-b7bd-4066-bc37-22a069c7a4c1
+INFO: key_placer.py:532: Removing 577d331c-e7c5-41ec-ade3-2c88ca38d914
+INFO: key_placer.py:532: Removing b84c38e6-a1d8-413d-965d-1b00e5ae5214
+INFO: key_placer.py:532: Removing 170bd069-d9c4-4b89-9c98-6962492bc23b
+INFO: key_placer.py:532: Removing 75fa9a9b-6155-41df-9917-475cf9796466
+INFO: key_placer.py:532: Removing faf4e139-2b2e-4880-a598-40af688f9176
+INFO: key_placer.py:532: Removing 20f7918f-d235-454b-b0c4-a8c621bfadaa
+INFO: key_placer.py:532: Removing c54cfa7c-4f78-4bd2-af04-f54f67534318
+INFO: key_placer.py:532: Removing c2f19e4b-fc79-4f59-a3d2-27ca27cc82c2
+INFO: key_placer.py:532: Removing 035039be-9331-40a1-af15-dcc8c724d51f
+INFO: key_placer.py:532: Removing 82ee4ed1-f83f-4171-967c-8c1001bb207a
+INFO: key_placer.py:532: Removing 9e84c246-a474-4904-968b-0155746adf77
+INFO: key_placer.py:532: Removing 05d6ffe1-db27-42b6-a3ae-5b67870f5301
+INFO: key_placer.py:532: Removing 440703ca-4d37-4aa3-9042-0fc756a379b2
+INFO: key_placer.py:532: Removing e9edc218-4048-4171-b144-bd4c99b37df4
+INFO: key_placer.py:532: Removing 57ac4c86-4374-4a0b-aaa8-3a1235a7f690
+INFO: key_placer.py:532: Removing 7bece8ec-415e-4105-adb2-134266776eff
+INFO: key_placer.py:532: Removing 9d321b59-124c-4c51-a25d-2a34605701b6
+INFO: key_placer.py:532: Removing 6709e787-a395-48b7-8fa7-6e45b37828a7
+INFO: key_placer.py:532: Removing 281647ea-14b6-4fec-9bb7-6111a8b66c05
+INFO: key_placer.py:532: Removing 81bcd481-772e-4345-81ab-3aa6a4ecdaba
+INFO: key_placer.py:532: Removing 1bba658f-c8a4-48c8-9421-1a4a37473c9f
+INFO: key_placer.py:532: Removing 7e53974c-2e38-4534-828e-1d3c50920257
+INFO: key_placer.py:532: Removing cbf1a743-ebb4-444d-82bd-a12ba898efe7
+INFO: key_placer.py:532: Removing 4e88acc0-ccd0-4de3-957e-db1cbff4f88f
+INFO: key_placer.py:532: Removing c168ae24-aae7-417c-8d02-9efbe78ef913
+INFO: key_placer.py:532: Removing 26163b86-af6e-4838-9e2d-88e79a92e21d
+INFO: key_placer.py:532: Removing ea5b13b2-76bf-4fc4-a37a-ff0a15c91449
+INFO: key_placer.py:532: Removing 7da35860-735f-4606-b153-3c6ce3dae3ce
+INFO: key_placer.py:532: Removing 8c53ddd5-1c07-4579-90b5-2c9c052b1a31
+INFO: key_placer.py:532: Removing 8920c948-ac57-47d1-aa97-eb4cc420ce8b
+INFO: key_placer.py:532: Removing c6958c96-6a1e-4685-9e9f-22ddae5a44a2
+INFO: key_placer.py:532: Removing 387e9fbe-abc2-4563-ab5e-6f32965c5eb9
+INFO: key_placer.py:532: Removing 3d709734-a413-43ec-8574-1879a67e270e
+INFO: key_placer.py:532: Removing 6c0390ee-8afd-42d6-9d0e-70f28eae201f
+INFO: key_placer.py:532: Removing 67d24e50-a1e3-41bb-982a-ac89cacbae68
+INFO: key_placer.py:532: Removing 243ef2a6-cc8e-42e5-a22b-d448eb401777
+INFO: key_placer.py:532: Removing 28b86f2d-2e17-4288-9d7b-4069eba0116f
+INFO: key_placer.py:532: Removing 261d861e-2bcf-41e8-84c6-079faa5d16d2
+INFO: key_placer.py:532: Removing 074778f6-64fb-44ac-aa10-f234f2eff1da
+INFO: key_placer.py:532: Removing e036aa8b-b857-4ab1-9c7e-995a2bb12d59
+INFO: key_placer.py:532: Removing 9bc7af41-2150-4822-81e1-d466d563a4d4
+INFO: key_placer.py:532: Removing ea6548bb-9d7d-4031-b61f-f67de0b7fb95
+INFO: key_placer.py:532: Removing f51b1aff-ffda-4bd5-a8fe-37552ffde884
+INFO: key_placer.py:532: Removing f1848912-2571-49ef-a0bf-ede046025d37
+INFO: key_placer.py:532: Removing e904e1fc-8790-4c86-97b9-83bb8738cb2e
+INFO: key_placer.py:532: Removing 73b8aec4-f252-42d7-a53a-2c73ff32a260
+INFO: key_placer.py:532: Removing 0e537a84-da0a-41be-a9ab-6c9e4644efbf
+INFO: key_placer.py:532: Removing 08137b4e-b6b0-4380-9366-85b0c2f9ce4e
+INFO: key_placer.py:532: Removing a51700ec-c0ae-4a0b-b886-9743225f0380
+INFO: key_placer.py:532: Removing 999adbc2-94a3-47f8-b2c9-98fa72cb8ca2
+INFO: key_placer.py:532: Removing 7a76b836-013e-47e1-bbe8-e02ef77a8d6b
+INFO: key_placer.py:532: Removing bba9909a-e584-461a-8a43-ca5551007f4b
+INFO: key_placer.py:532: Removing 452b47df-c1e6-44b1-9543-52eabdde1b2b
+INFO: key_placer.py:532: Removing b4c50729-4171-4a37-b8ca-364e19e026cd
+INFO: key_placer.py:532: Removing 7a827dac-166c-45bf-81ac-fd4d266d6748
+INFO: key_placer.py:532: Removing 2afc3ff5-8058-4c7d-9da7-a073190fbf5e
+INFO: key_placer.py:532: Removing 3fee4fcf-480e-4828-8e24-c7eb82a1e3e9
+INFO: key_placer.py:520: Removing dangling tracks

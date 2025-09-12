@@ -4,4 +4,5 @@
   (lib (name "CherryMX_Base")(type "KiCad")(uri "${KIPRJMOD}/lib/symbols/CherryMX.kicad_sym")(options "")(descr ""))
   (lib (name "SK6812MINI-E (4960)")(type "KiCad")(uri "${KIPRJMOD}/lib/SK6812MINI-E (4960)/SK6812MINI-E (4960).kicad_sym")(options "")(descr ""))
   (lib (name "CherryMX")(type "Legacy")(uri "${KIPRJMOD}/lib/kicad-libraries-master/symbols/CherryMX.lib")(options "")(descr ""))
+  (lib (name "ABM8-272-T3")(type "KiCad")(uri "${KIPRJMOD}/lib/ABM8_272_T3/ABM8-272-T3.kicad_sym")(options "")(descr ""))
 )
